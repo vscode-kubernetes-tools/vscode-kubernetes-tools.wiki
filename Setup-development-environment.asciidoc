@@ -1,5 +1,6 @@
 1. Download the source code from this repo.
 2. Open it in vscode
 3. `npm install`
-4. Launch the extension in debug mode by clicking `Launch Extension` button at the status bar.
-5. Add some breakpoints in source code, and start debugging extension.
+4. Install Red Hat YAML extension and reload.
+5. Launch the extension in debug mode by clicking `Launch Extension` button at the status bar.
+6. Add some breakpoints in source code, and start debugging extension.
