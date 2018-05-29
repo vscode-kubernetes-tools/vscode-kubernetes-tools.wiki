@@ -56,3 +56,6 @@ acs-engine also has a `vlabs` API version which is for work in progress that isn
 
 **Question:** Should we have telemetry for consumers requesting API versions, so we can get a sense for what API versions are in use?  (Obviously we would disclose this and respect the standard opt-out mechanism.)
 
+## Adding commands to the tree
+
+An extension can declaratively add commands to existing tree items (via package.json) if it knows the appropriate view and viewItem IDs.  It would be good to document our IDs so that third party extensions can do this.  However, this inflicts backward compatibility requirements on our IDs, which we can't necessarily honour, because if we need to change an ID then there's no way to say 'also things that refer to this other name, hook them up too.'  Not sure what to do about this.
