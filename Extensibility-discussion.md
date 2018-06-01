@@ -3,6 +3,7 @@ We want to enable other extensions to build on top of the Kubernetes extension, 
 * Support new sources for Create Cluster and Add Existing Cluster (e.g. adding GKE or EKS).
 * Add new nodes to the Kubernetes tree view (e.g. service catalog) - though core k8s resources should probably be added to the base extension via PR.
 * Commands specific to particular CRDs.
+* Access to additional development and deployment tools, e.g. Skaffold.
 * What else?
 
 For the authors of other extensions to do this safely, we need to provide a stable, supported and well-documented API into the Kubernetes extension.  We also need to do it in a way that doesn't impede our ability to push the base extension forward, or that allows us to get an initial API out reasonably quickly and then build on that as we and our users discover new use cases.
