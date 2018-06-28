@@ -7,7 +7,9 @@
 
 1. Download the experimental extension package: https://www.dropbox.com/s/8cg2zknzv5pyxuy/vscode-kubernetes-tools-6.6.6.vsix?dl=0
 
-2. Side load the extension from the vsix from the terminal. You'll run `code –install-extension /path/to/vs-code-kubernetes-tools-6.6.6.vsix` in a terminal window.
+2. Side load the extension from the downloaded VSIX:
+* From the terminal: Run `code –install-extension /path/to/vs-code-kubernetes-tools-6.6.6.vsix`
+* From the Visual Studio Code command palette (Ctrl/Command - Shift - P) : `Extensions: Install from VSIX...`, and select the `vsix package`. 
  
 3. Make sure to have the custom draft pack-repo added to draft. This can be added by running `draft pack-repo add https://github.com/bnookala/draft`
  
