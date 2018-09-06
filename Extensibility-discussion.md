@@ -49,6 +49,8 @@ src
     apiadapter.2.ts
 ```
 
+A broad disadvantage of this scheme is that it requires us to rev the _whole_ API every time we want to change something.  We could try to get fancy and have multiple APIs (e.g. cluster provider API, tree API, etc.) and the entry point would dispense separate (and separately versioned) API objects for these.  E.g. consumer would call `e.api('cluster-provider', '2.0')` to get v2 of the cluster provider API.  This might bite us on the bum if one API needs to refer to an interface from a different API.
+
 I don't think we need to overengineer versioning (e.g. semver-style compatibility matrices) as I don't think we'll have that many consumers, nor a very broad API surface nor a large number of versions.  We just need to make sure that if a consumer requests a particular API version then we don't break them.
 
 acs-engine also has a `vlabs` API version which is for work in progress that isn't guaranteed to be stable yet.  When they want to release an API, they snapshot `vlabs` at a suitable version number.  That would probably work well for us (we did something similar on Azure Batch too), as it would provide a way to provide a preview API for an extension author who wanted to offer something not covered by the existing API (and to gain feedback from the extension author before we stabilised the API).
