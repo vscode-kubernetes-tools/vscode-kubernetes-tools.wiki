@@ -1,7 +1,7 @@
 * linkerd: https://github.com/bnookala/vscode-linkerd
 * AKS: https://github.com/Azure/vscode-aks-tools
 * Access Viewer (rakkess and who-can): https://github.com/deislabs/vscode-kubernetes-access-viewer (currently private, should move)
-* Weave Scope: somewhere in ralphland
+* Weave Scope: https://github.com/squillace/kube-scope-weave
 * Samples (small focused ones): https://github.com/Azure/vscode-kubernetes-tools-api-samples/
   * Server version in tree
   * Service catalogue
